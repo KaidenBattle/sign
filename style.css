@@ -1,0 +1,79 @@
+body{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    height: 100vh;
+    background: #222;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.banner{
+    background-color: #fff;
+    width: 300px;
+    height: 150px;
+    border-radius: 10p;
+    position: relative;
+    text-align:center;
+}
+.banner img {
+    width: 80px;
+    position:  absolute;
+    right:-40px;
+    top:-50px;
+    transform: rotate(30deg);
+}
+.closed h1 {
+    background-color: #ccc;
+    width: 300px;
+    font-family: "poller one", sans-serif;
+    padding: 5px 0;
+    margin-bottom: 15px;
+}
+.closed p, .closed h2{
+    background-color: #fff;
+    width: 300px;
+    font-size:35px;
+    line-height: .02;
+    font-family: "oswald", serif ;
+   
+}
+.closed font size
+.pin {
+    position: absolute;
+    top: -150px;
+    left: 45%;
+    color: #fff;
+}
+.lines {
+    position: relative;
+    top: 150px;
+    background-color: #ccc;
+}
+.lines::before {
+    content:"";
+    display: block;
+    width:158px;
+    height: 2px;
+    left:7%;
+    background-color: #ddd
+    postition: absolute;
+    top:-220px;
+    transform: rotatate(120deg);
+}
+.lines:: ::after{
+    content:"";
+    display: block;
+    width: 158px;
+    height: 2px;
+    right: 13%
+
+}
+.banner:hover{
+    transform: roatate(-10 deg);
+}
